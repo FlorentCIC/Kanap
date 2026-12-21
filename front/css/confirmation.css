@@ -1,0 +1,42 @@
+
+/*****************/
+/*Confirmation*/
+/*****************/
+
+.confirmation {
+	display: flex;
+	justify-content: center;
+	margin-top: 85px;
+	margin-bottom: 85px;
+	padding: 0 25px;
+}
+
+.confirmation p {
+	background-color: white;
+	color: #3d424f;
+	text-align: center;
+	font-weight: 500;
+	padding: 30px;
+	border-radius: 25px;
+	max-width: 700px;
+	width: 100%;
+	box-sizing: border-box;
+	line-height: 1.6;
+}
+
+
+/***************/
+/*Media queries*/
+/***************/
+
+@media (max-width: 575.98px) {
+	.confirmation {
+		margin-top: 55px;
+		margin-bottom: 55px;
+		padding: 0 15px;
+	}
+
+	.confirmation p {
+		padding: 22px 18px;
+	}
+}
