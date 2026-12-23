@@ -1,10 +1,10 @@
 {
 	"folders": [
 		{
-			"path": "..\\..\\back"
+			"path": "back"
 		},
 		{
-			"path": ".."
+			"path": "front"
 		}
 	],
 	"settings": {
