@@ -6,7 +6,7 @@ let img = "";
 /*localStorage.removeItem("achat");*/
 
 /* On appelle l'API */
-fetch("http://localhost:3000/api/products")
+fetch(`${API_BASE_URL}/api/products`)
   .then(function (productsArray) {
     if (productsArray.ok) {
       return productsArray.json();

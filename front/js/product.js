@@ -10,7 +10,7 @@ if (!id) {
 }
 
 if (id) {
-  fetch("http://localhost:3000/api/products")
+  fetch(`${API_BASE_URL}/api/products`)
     .then(function (productsArray) {
       if (!productsArray.ok) {
         throw new Error("Erreur HTTP : " + productsArray.status);

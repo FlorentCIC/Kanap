@@ -5,7 +5,7 @@ const allBasketJson = allBasket ? JSON.parse(allBasket) : [];
 
 /* Appel de l'API */
 
-fetch("http://localhost:3000/api/products")
+fetch(`${API_BASE_URL}/api/products`)
   .then(function (productsArray) {
     if (!productsArray.ok) {
       throw new Error("Erreur HTTP : " + productsArray.status);
@@ -361,7 +361,7 @@ fetch("http://localhost:3000/api/products")
 
         /* Envoi de la commande au serveur */
 
-        fetch("http://localhost:3000/api/products/order", options)
+        fetch(`${API_BASE_URL}/api/products/order`, options)
           .then(function (response) {
             if (!response.ok) {
               throw new Error("Erreur lors de l'envoi de la commande");
